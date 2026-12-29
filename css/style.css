@@ -336,3 +336,4 @@ main,footer,nav{position:relative;z-index:1}
 .cert-card h3{font-size:1.08rem;line-height:1.3;margin-bottom:.6rem}
 .cert-meta{font-size:.88rem;color:var(--muted);line-height:1.55}
 @media (prefers-reduced-motion:reduce){.cert-track{animation:none;flex-wrap:wrap;width:auto;justify-content:center}}
+.cert-wall-title{margin-top:2.6rem;font-size:1.25rem}
