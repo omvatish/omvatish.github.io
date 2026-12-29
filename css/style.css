@@ -322,3 +322,17 @@ main,footer,nav{position:relative;z-index:1}
   .role-card,.skill-card,.edu-card,.project-card{background:#fff;border-color:#ccc}
   .role-card p,.resp p,.role-list li,.edu-card p,.edu-card li{color:#333}
 }
+
+/* ---------- Certifications sliding wall ---------- */
+.cert-marquee{overflow:hidden;margin-top:2rem;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.cert-track{display:flex;gap:1rem;width:max-content;padding:.5rem 0;animation:cert-slide 26s linear infinite}
+.cert-marquee:hover .cert-track{animation-play-state:paused}
+@keyframes cert-slide{to{transform:translateX(-50%)}}
+.cert-card{width:260px;flex:0 0 auto;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:1.4rem}
+.cert-badge{width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1rem;margin-bottom:1rem}
+.cert-badge.nv{background:#76b900;color:#000}
+.cert-badge.bi{background:#e31837;color:#fff}
+.cert-issuer{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:.35rem}
+.cert-card h3{font-size:1.08rem;line-height:1.3;margin-bottom:.6rem}
+.cert-meta{font-size:.88rem;color:var(--muted);line-height:1.55}
+@media (prefers-reduced-motion:reduce){.cert-track{animation:none;flex-wrap:wrap;width:auto;justify-content:center}}
